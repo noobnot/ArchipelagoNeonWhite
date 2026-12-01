@@ -1,0 +1,6400 @@
+[
+  {
+    "name": "Neon Rank",
+    "type": "consumable",
+    "img": "images/NeonRank.png",
+    "codes": "Neon Rank",
+    "max_quantity": 301
+  },
+  {
+    "name": "Mission Unlock",
+    "type": "consumable",
+    "img": "images/MissionUnlock.png",
+    "codes": "Mission Unlock",
+    "max_quantity": 60
+  },
+  {
+    "name": "Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Katana"
+  },
+  {
+    "name": "Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Purify (Fire)"
+  },
+  {
+    "name": "Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Purify (Discard)"
+  },
+  {
+    "name": "Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Elevate (Fire)"
+  },
+  {
+    "name": "Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Elevate (Discard)"
+  },
+  {
+    "name": "Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Godspeed (Fire)"
+  },
+  {
+    "name": "Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Godspeed (Discard)"
+  },
+  {
+    "name": "Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Stomp (Fire)"
+  },
+  {
+    "name": "Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Stomp (Discard)"
+  },
+  {
+    "name": "Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Fireball (Fire)"
+  },
+  {
+    "name": "Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Fireball (Discard)"
+  },
+  {
+    "name": "Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Dominion (Fire)"
+  },
+  {
+    "name": "Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Dominion (Discard)"
+  },
+  {
+    "name": "Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Book of Life"
+  },
+  {
+    "name": "Rebirth - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Rebirth - Katana"
+  },
+  {
+    "name": "Rebirth - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Rebirth - Purify (Fire)"
+  },
+  {
+    "name": "Rebirth - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Rebirth - Purify (Discard)"
+  },
+  {
+    "name": "Rebirth - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Rebirth - Elevate (Fire)"
+  },
+  {
+    "name": "Rebirth - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Rebirth - Elevate (Discard)"
+  },
+  {
+    "name": "Rebirth - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Rebirth - Godspeed (Fire)"
+  },
+  {
+    "name": "Rebirth - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Rebirth - Godspeed (Discard)"
+  },
+  {
+    "name": "Rebirth - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Rebirth - Stomp (Fire)"
+  },
+  {
+    "name": "Rebirth - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Rebirth - Stomp (Discard)"
+  },
+  {
+    "name": "Rebirth - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Rebirth - Fireball (Fire)"
+  },
+  {
+    "name": "Rebirth - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Rebirth - Fireball (Discard)"
+  },
+  {
+    "name": "Rebirth - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Rebirth - Dominion (Fire)"
+  },
+  {
+    "name": "Rebirth - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Rebirth - Dominion (Discard)"
+  },
+  {
+    "name": "Rebirth - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Rebirth - Book of Life"
+  },
+  {
+    "name": "Killer Inside - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Killer Inside - Katana"
+  },
+  {
+    "name": "Killer Inside - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Killer Inside - Purify (Fire)"
+  },
+  {
+    "name": "Killer Inside - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Killer Inside - Purify (Discard)"
+  },
+  {
+    "name": "Killer Inside - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Killer Inside - Elevate (Fire)"
+  },
+  {
+    "name": "Killer Inside - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Killer Inside - Elevate (Discard)"
+  },
+  {
+    "name": "Killer Inside - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Killer Inside - Godspeed (Fire)"
+  },
+  {
+    "name": "Killer Inside - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Killer Inside - Godspeed (Discard)"
+  },
+  {
+    "name": "Killer Inside - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Killer Inside - Stomp (Fire)"
+  },
+  {
+    "name": "Killer Inside - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Killer Inside - Stomp (Discard)"
+  },
+  {
+    "name": "Killer Inside - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Killer Inside - Fireball (Fire)"
+  },
+  {
+    "name": "Killer Inside - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Killer Inside - Fireball (Discard)"
+  },
+  {
+    "name": "Killer Inside - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Killer Inside - Dominion (Fire)"
+  },
+  {
+    "name": "Killer Inside - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Killer Inside - Dominion (Discard)"
+  },
+  {
+    "name": "Killer Inside - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Killer Inside - Book of Life"
+  },
+  {
+    "name": "Only Shallow - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Only Shallow - Katana"
+  },
+  {
+    "name": "Only Shallow - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Only Shallow - Purify (Fire)"
+  },
+  {
+    "name": "Only Shallow - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Only Shallow - Purify (Discard)"
+  },
+  {
+    "name": "Only Shallow - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Only Shallow - Elevate (Fire)"
+  },
+  {
+    "name": "Only Shallow - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Only Shallow - Elevate (Discard)"
+  },
+  {
+    "name": "Only Shallow - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Only Shallow - Godspeed (Fire)"
+  },
+  {
+    "name": "Only Shallow - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Only Shallow - Godspeed (Discard)"
+  },
+  {
+    "name": "Only Shallow - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Only Shallow - Stomp (Fire)"
+  },
+  {
+    "name": "Only Shallow - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Only Shallow - Stomp (Discard)"
+  },
+  {
+    "name": "Only Shallow - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Only Shallow - Fireball (Fire)"
+  },
+  {
+    "name": "Only Shallow - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Only Shallow - Fireball (Discard)"
+  },
+  {
+    "name": "Only Shallow - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Only Shallow - Dominion (Fire)"
+  },
+  {
+    "name": "Only Shallow - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Only Shallow - Dominion (Discard)"
+  },
+  {
+    "name": "Only Shallow - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Only Shallow - Book of Life"
+  },
+  {
+    "name": "The Old City - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "The Old City - Katana"
+  },
+  {
+    "name": "The Old City - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "The Old City - Purify (Fire)"
+  },
+  {
+    "name": "The Old City - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "The Old City - Purify (Discard)"
+  },
+  {
+    "name": "The Old City - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "The Old City - Elevate (Fire)"
+  },
+  {
+    "name": "The Old City - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "The Old City - Elevate (Discard)"
+  },
+  {
+    "name": "The Old City - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "The Old City - Godspeed (Fire)"
+  },
+  {
+    "name": "The Old City - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "The Old City - Godspeed (Discard)"
+  },
+  {
+    "name": "The Old City - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "The Old City - Stomp (Fire)"
+  },
+  {
+    "name": "The Old City - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "The Old City - Stomp (Discard)"
+  },
+  {
+    "name": "The Old City - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "The Old City - Fireball (Fire)"
+  },
+  {
+    "name": "The Old City - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "The Old City - Fireball (Discard)"
+  },
+  {
+    "name": "The Old City - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "The Old City - Dominion (Fire)"
+  },
+  {
+    "name": "The Old City - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "The Old City - Dominion (Discard)"
+  },
+  {
+    "name": "The Old City - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "The Old City - Book of Life"
+  },
+  {
+    "name": "The Burn That Cures - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "The Burn That Cures - Katana"
+  },
+  {
+    "name": "The Burn That Cures - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "The Burn That Cures - Purify (Fire)"
+  },
+  {
+    "name": "The Burn That Cures - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "The Burn That Cures - Purify (Discard)"
+  },
+  {
+    "name": "The Burn That Cures - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "The Burn That Cures - Elevate (Fire)"
+  },
+  {
+    "name": "The Burn That Cures - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "The Burn That Cures - Elevate (Discard)"
+  },
+  {
+    "name": "The Burn That Cures - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "The Burn That Cures - Godspeed (Fire)"
+  },
+  {
+    "name": "The Burn That Cures - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "The Burn That Cures - Godspeed (Discard)"
+  },
+  {
+    "name": "The Burn That Cures - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "The Burn That Cures - Stomp (Fire)"
+  },
+  {
+    "name": "The Burn That Cures - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "The Burn That Cures - Stomp (Discard)"
+  },
+  {
+    "name": "The Burn That Cures - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "The Burn That Cures - Fireball (Fire)"
+  },
+  {
+    "name": "The Burn That Cures - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "The Burn That Cures - Fireball (Discard)"
+  },
+  {
+    "name": "The Burn That Cures - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "The Burn That Cures - Dominion (Fire)"
+  },
+  {
+    "name": "The Burn That Cures - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "The Burn That Cures - Dominion (Discard)"
+  },
+  {
+    "name": "The Burn That Cures - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "The Burn That Cures - Book of Life"
+  },
+  {
+    "name": "Covenant - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Covenant - Katana"
+  },
+  {
+    "name": "Covenant - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Covenant - Purify (Fire)"
+  },
+  {
+    "name": "Covenant - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Covenant - Purify (Discard)"
+  },
+  {
+    "name": "Covenant - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Covenant - Elevate (Fire)"
+  },
+  {
+    "name": "Covenant - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Covenant - Elevate (Discard)"
+  },
+  {
+    "name": "Covenant - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Covenant - Godspeed (Fire)"
+  },
+  {
+    "name": "Covenant - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Covenant - Godspeed (Discard)"
+  },
+  {
+    "name": "Covenant - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Covenant - Stomp (Fire)"
+  },
+  {
+    "name": "Covenant - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Covenant - Stomp (Discard)"
+  },
+  {
+    "name": "Covenant - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Covenant - Fireball (Fire)"
+  },
+  {
+    "name": "Covenant - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Covenant - Fireball (Discard)"
+  },
+  {
+    "name": "Covenant - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Covenant - Dominion (Fire)"
+  },
+  {
+    "name": "Covenant - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Covenant - Dominion (Discard)"
+  },
+  {
+    "name": "Covenant - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Covenant - Book of Life"
+  },
+  {
+    "name": "Reckoning - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Reckoning - Katana"
+  },
+  {
+    "name": "Reckoning - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Reckoning - Purify (Fire)"
+  },
+  {
+    "name": "Reckoning - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Reckoning - Purify (Discard)"
+  },
+  {
+    "name": "Reckoning - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Reckoning - Elevate (Fire)"
+  },
+  {
+    "name": "Reckoning - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Reckoning - Elevate (Discard)"
+  },
+  {
+    "name": "Reckoning - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Reckoning - Godspeed (Fire)"
+  },
+  {
+    "name": "Reckoning - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Reckoning - Godspeed (Discard)"
+  },
+  {
+    "name": "Reckoning - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Reckoning - Stomp (Fire)"
+  },
+  {
+    "name": "Reckoning - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Reckoning - Stomp (Discard)"
+  },
+  {
+    "name": "Reckoning - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Reckoning - Fireball (Fire)"
+  },
+  {
+    "name": "Reckoning - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Reckoning - Fireball (Discard)"
+  },
+  {
+    "name": "Reckoning - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Reckoning - Dominion (Fire)"
+  },
+  {
+    "name": "Reckoning - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Reckoning - Dominion (Discard)"
+  },
+  {
+    "name": "Reckoning - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Reckoning - Book of Life"
+  },
+  {
+    "name": "Benediction - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Benediction - Katana"
+  },
+  {
+    "name": "Benediction - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Benediction - Purify (Fire)"
+  },
+  {
+    "name": "Benediction - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Benediction - Purify (Discard)"
+  },
+  {
+    "name": "Benediction - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Benediction - Elevate (Fire)"
+  },
+  {
+    "name": "Benediction - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Benediction - Elevate (Discard)"
+  },
+  {
+    "name": "Benediction - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Benediction - Godspeed (Fire)"
+  },
+  {
+    "name": "Benediction - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Benediction - Godspeed (Discard)"
+  },
+  {
+    "name": "Benediction - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Benediction - Stomp (Fire)"
+  },
+  {
+    "name": "Benediction - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Benediction - Stomp (Discard)"
+  },
+  {
+    "name": "Benediction - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Benediction - Fireball (Fire)"
+  },
+  {
+    "name": "Benediction - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Benediction - Fireball (Discard)"
+  },
+  {
+    "name": "Benediction - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Benediction - Dominion (Fire)"
+  },
+  {
+    "name": "Benediction - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Benediction - Dominion (Discard)"
+  },
+  {
+    "name": "Benediction - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Benediction - Book of Life"
+  },
+  {
+    "name": "Apocrypha - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Apocrypha - Katana"
+  },
+  {
+    "name": "Apocrypha - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Apocrypha - Purify (Fire)"
+  },
+  {
+    "name": "Apocrypha - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Apocrypha - Purify (Discard)"
+  },
+  {
+    "name": "Apocrypha - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Apocrypha - Elevate (Fire)"
+  },
+  {
+    "name": "Apocrypha - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Apocrypha - Elevate (Discard)"
+  },
+  {
+    "name": "Apocrypha - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Apocrypha - Godspeed (Fire)"
+  },
+  {
+    "name": "Apocrypha - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Apocrypha - Godspeed (Discard)"
+  },
+  {
+    "name": "Apocrypha - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Apocrypha - Stomp (Fire)"
+  },
+  {
+    "name": "Apocrypha - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Apocrypha - Stomp (Discard)"
+  },
+  {
+    "name": "Apocrypha - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Apocrypha - Fireball (Fire)"
+  },
+  {
+    "name": "Apocrypha - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Apocrypha - Fireball (Discard)"
+  },
+  {
+    "name": "Apocrypha - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Apocrypha - Dominion (Fire)"
+  },
+  {
+    "name": "Apocrypha - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Apocrypha - Dominion (Discard)"
+  },
+  {
+    "name": "Apocrypha - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Apocrypha - Book of Life"
+  },
+  {
+    "name": "The Third Temple - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "The Third Temple - Katana"
+  },
+  {
+    "name": "The Third Temple - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "The Third Temple - Purify (Fire)"
+  },
+  {
+    "name": "The Third Temple - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "The Third Temple - Purify (Discard)"
+  },
+  {
+    "name": "The Third Temple - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "The Third Temple - Elevate (Fire)"
+  },
+  {
+    "name": "The Third Temple - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "The Third Temple - Elevate (Discard)"
+  },
+  {
+    "name": "The Third Temple - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "The Third Temple - Godspeed (Fire)"
+  },
+  {
+    "name": "The Third Temple - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "The Third Temple - Godspeed (Discard)"
+  },
+  {
+    "name": "The Third Temple - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "The Third Temple - Stomp (Fire)"
+  },
+  {
+    "name": "The Third Temple - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "The Third Temple - Stomp (Discard)"
+  },
+  {
+    "name": "The Third Temple - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "The Third Temple - Fireball (Fire)"
+  },
+  {
+    "name": "The Third Temple - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "The Third Temple - Fireball (Discard)"
+  },
+  {
+    "name": "The Third Temple - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "The Third Temple - Dominion (Fire)"
+  },
+  {
+    "name": "The Third Temple - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "The Third Temple - Dominion (Discard)"
+  },
+  {
+    "name": "The Third Temple - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "The Third Temple - Book of Life"
+  },
+  {
+    "name": "Thousand Pound Butterfly - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Thousand Pound Butterfly - Katana"
+  },
+  {
+    "name": "Thousand Pound Butterfly - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Thousand Pound Butterfly - Purify (Fire)"
+  },
+  {
+    "name": "Thousand Pound Butterfly - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Thousand Pound Butterfly - Purify (Discard)"
+  },
+  {
+    "name": "Thousand Pound Butterfly - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Thousand Pound Butterfly - Elevate (Fire)"
+  },
+  {
+    "name": "Thousand Pound Butterfly - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Thousand Pound Butterfly - Elevate (Discard)"
+  },
+  {
+    "name": "Thousand Pound Butterfly - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Thousand Pound Butterfly - Godspeed (Fire)"
+  },
+  {
+    "name": "Thousand Pound Butterfly - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Thousand Pound Butterfly - Godspeed (Discard)"
+  },
+  {
+    "name": "Thousand Pound Butterfly - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Thousand Pound Butterfly - Stomp (Fire)"
+  },
+  {
+    "name": "Thousand Pound Butterfly - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Thousand Pound Butterfly - Stomp (Discard)"
+  },
+  {
+    "name": "Thousand Pound Butterfly - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Thousand Pound Butterfly - Fireball (Fire)"
+  },
+  {
+    "name": "Thousand Pound Butterfly - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Thousand Pound Butterfly - Fireball (Discard)"
+  },
+  {
+    "name": "Thousand Pound Butterfly - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Thousand Pound Butterfly - Dominion (Fire)"
+  },
+  {
+    "name": "Thousand Pound Butterfly - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Thousand Pound Butterfly - Dominion (Discard)"
+  },
+  {
+    "name": "Thousand Pound Butterfly - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Thousand Pound Butterfly - Book of Life"
+  },
+  {
+    "name": "Hand of God - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Hand of God - Katana"
+  },
+  {
+    "name": "Hand of God - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Hand of God - Purify (Fire)"
+  },
+  {
+    "name": "Hand of God - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Hand of God - Purify (Discard)"
+  },
+  {
+    "name": "Hand of God - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Hand of God - Elevate (Fire)"
+  },
+  {
+    "name": "Hand of God - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Hand of God - Elevate (Discard)"
+  },
+  {
+    "name": "Hand of God - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Hand of God - Godspeed (Fire)"
+  },
+  {
+    "name": "Hand of God - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Hand of God - Godspeed (Discard)"
+  },
+  {
+    "name": "Hand of God - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Hand of God - Stomp (Fire)"
+  },
+  {
+    "name": "Hand of God - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Hand of God - Stomp (Discard)"
+  },
+  {
+    "name": "Hand of God - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Hand of God - Fireball (Fire)"
+  },
+  {
+    "name": "Hand of God - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Hand of God - Fireball (Discard)"
+  },
+  {
+    "name": "Hand of God - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Hand of God - Dominion (Fire)"
+  },
+  {
+    "name": "Hand of God - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Hand of God - Dominion (Discard)"
+  },
+  {
+    "name": "Hand of God - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Hand of God - Book of Life"
+  },
+  {
+    "name": "Red Sidequests - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Red Sidequests - Katana"
+  },
+  {
+    "name": "Red Sidequests - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Red Sidequests - Purify (Fire)"
+  },
+  {
+    "name": "Red Sidequests - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Red Sidequests - Purify (Discard)"
+  },
+  {
+    "name": "Red Sidequests - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Red Sidequests - Elevate (Fire)"
+  },
+  {
+    "name": "Red Sidequests - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Red Sidequests - Elevate (Discard)"
+  },
+  {
+    "name": "Red Sidequests - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Red Sidequests - Godspeed (Fire)"
+  },
+  {
+    "name": "Red Sidequests - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Red Sidequests - Godspeed (Discard)"
+  },
+  {
+    "name": "Red Sidequests - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Red Sidequests - Stomp (Fire)"
+  },
+  {
+    "name": "Red Sidequests - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Red Sidequests - Stomp (Discard)"
+  },
+  {
+    "name": "Red Sidequests - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Red Sidequests - Fireball (Fire)"
+  },
+  {
+    "name": "Red Sidequests - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Red Sidequests - Fireball (Discard)"
+  },
+  {
+    "name": "Red Sidequests - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Red Sidequests - Dominion (Fire)"
+  },
+  {
+    "name": "Red Sidequests - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Red Sidequests - Dominion (Discard)"
+  },
+  {
+    "name": "Red Sidequests - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Red Sidequests - Book of Life"
+  },
+  {
+    "name": "Violet Sidequests - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Violet Sidequests - Katana"
+  },
+  {
+    "name": "Violet Sidequests - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Violet Sidequests - Purify (Fire)"
+  },
+  {
+    "name": "Violet Sidequests - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Violet Sidequests - Purify (Discard)"
+  },
+  {
+    "name": "Violet Sidequests - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Violet Sidequests - Elevate (Fire)"
+  },
+  {
+    "name": "Violet Sidequests - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Violet Sidequests - Elevate (Discard)"
+  },
+  {
+    "name": "Violet Sidequests - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Violet Sidequests - Godspeed (Fire)"
+  },
+  {
+    "name": "Violet Sidequests - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Violet Sidequests - Godspeed (Discard)"
+  },
+  {
+    "name": "Violet Sidequests - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Violet Sidequests - Stomp (Fire)"
+  },
+  {
+    "name": "Violet Sidequests - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Violet Sidequests - Stomp (Discard)"
+  },
+  {
+    "name": "Violet Sidequests - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Violet Sidequests - Fireball (Fire)"
+  },
+  {
+    "name": "Violet Sidequests - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Violet Sidequests - Fireball (Discard)"
+  },
+  {
+    "name": "Violet Sidequests - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Violet Sidequests - Dominion (Fire)"
+  },
+  {
+    "name": "Violet Sidequests - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Violet Sidequests - Dominion (Discard)"
+  },
+  {
+    "name": "Violet Sidequests - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Violet Sidequests - Book of Life"
+  },
+  {
+    "name": "Yellow Sidequests - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Yellow Sidequests - Katana"
+  },
+  {
+    "name": "Yellow Sidequests - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Yellow Sidequests - Purify (Fire)"
+  },
+  {
+    "name": "Yellow Sidequests - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Yellow Sidequests - Purify (Discard)"
+  },
+  {
+    "name": "Yellow Sidequests - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Yellow Sidequests - Elevate (Fire)"
+  },
+  {
+    "name": "Yellow Sidequests - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Yellow Sidequests - Elevate (Discard)"
+  },
+  {
+    "name": "Yellow Sidequests - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Yellow Sidequests - Godspeed (Fire)"
+  },
+  {
+    "name": "Yellow Sidequests - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Yellow Sidequests - Godspeed (Discard)"
+  },
+  {
+    "name": "Yellow Sidequests - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Yellow Sidequests - Stomp (Fire)"
+  },
+  {
+    "name": "Yellow Sidequests - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Yellow Sidequests - Stomp (Discard)"
+  },
+  {
+    "name": "Yellow Sidequests - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Yellow Sidequests - Fireball (Fire)"
+  },
+  {
+    "name": "Yellow Sidequests - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Yellow Sidequests - Fireball (Discard)"
+  },
+  {
+    "name": "Yellow Sidequests - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Yellow Sidequests - Dominion (Fire)"
+  },
+  {
+    "name": "Yellow Sidequests - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Yellow Sidequests - Dominion (Discard)"
+  },
+  {
+    "name": "Yellow Sidequests - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Yellow Sidequests - Book of Life"
+  },
+  {
+    "name": "Mission 1 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 1 - Katana"
+  },
+  {
+    "name": "Mission 1 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 1 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 1 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 1 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 1 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 1 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 1 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 1 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 1 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 1 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 1 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 1 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 1 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 1 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 1 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 1 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 1 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 1 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 1 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 1 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 1 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 1 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 1 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 1 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 1 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 1 - Book of Life"
+  },
+  {
+    "name": "Mission 2 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 2 - Katana"
+  },
+  {
+    "name": "Mission 2 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 2 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 2 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 2 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 2 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 2 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 2 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 2 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 2 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 2 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 2 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 2 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 2 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 2 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 2 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 2 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 2 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 2 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 2 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 2 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 2 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 2 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 2 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 2 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 2 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 2 - Book of Life"
+  },
+  {
+    "name": "Mission 3 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 3 - Katana"
+  },
+  {
+    "name": "Mission 3 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 3 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 3 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 3 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 3 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 3 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 3 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 3 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 3 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 3 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 3 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 3 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 3 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 3 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 3 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 3 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 3 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 3 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 3 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 3 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 3 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 3 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 3 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 3 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 3 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 3 - Book of Life"
+  },
+  {
+    "name": "Mission 4 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 4 - Katana"
+  },
+  {
+    "name": "Mission 4 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 4 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 4 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 4 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 4 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 4 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 4 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 4 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 4 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 4 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 4 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 4 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 4 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 4 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 4 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 4 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 4 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 4 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 4 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 4 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 4 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 4 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 4 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 4 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 4 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 4 - Book of Life"
+  },
+  {
+    "name": "Mission 5 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 5 - Katana"
+  },
+  {
+    "name": "Mission 5 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 5 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 5 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 5 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 5 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 5 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 5 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 5 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 5 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 5 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 5 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 5 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 5 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 5 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 5 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 5 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 5 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 5 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 5 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 5 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 5 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 5 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 5 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 5 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 5 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 5 - Book of Life"
+  },
+  {
+    "name": "Mission 6 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 6 - Katana"
+  },
+  {
+    "name": "Mission 6 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 6 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 6 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 6 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 6 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 6 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 6 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 6 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 6 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 6 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 6 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 6 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 6 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 6 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 6 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 6 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 6 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 6 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 6 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 6 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 6 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 6 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 6 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 6 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 6 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 6 - Book of Life"
+  },
+  {
+    "name": "Mission 7 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 7 - Katana"
+  },
+  {
+    "name": "Mission 7 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 7 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 7 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 7 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 7 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 7 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 7 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 7 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 7 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 7 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 7 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 7 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 7 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 7 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 7 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 7 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 7 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 7 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 7 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 7 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 7 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 7 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 7 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 7 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 7 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 7 - Book of Life"
+  },
+  {
+    "name": "Mission 8 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 8 - Katana"
+  },
+  {
+    "name": "Mission 8 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 8 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 8 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 8 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 8 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 8 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 8 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 8 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 8 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 8 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 8 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 8 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 8 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 8 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 8 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 8 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 8 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 8 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 8 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 8 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 8 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 8 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 8 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 8 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 8 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 8 - Book of Life"
+  },
+  {
+    "name": "Mission 9 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 9 - Katana"
+  },
+  {
+    "name": "Mission 9 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 9 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 9 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 9 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 9 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 9 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 9 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 9 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 9 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 9 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 9 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 9 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 9 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 9 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 9 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 9 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 9 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 9 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 9 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 9 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 9 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 9 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 9 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 9 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 9 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 9 - Book of Life"
+  },
+  {
+    "name": "Mission 10 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 10 - Katana"
+  },
+  {
+    "name": "Mission 10 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 10 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 10 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 10 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 10 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 10 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 10 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 10 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 10 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 10 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 10 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 10 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 10 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 10 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 10 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 10 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 10 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 10 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 10 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 10 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 10 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 10 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 10 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 10 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 10 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 10 - Book of Life"
+  },
+  {
+    "name": "Mission 11 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 11 - Katana"
+  },
+  {
+    "name": "Mission 11 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 11 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 11 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 11 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 11 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 11 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 11 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 11 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 11 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 11 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 11 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 11 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 11 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 11 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 11 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 11 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 11 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 11 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 11 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 11 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 11 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 11 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 11 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 11 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 11 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 11 - Book of Life"
+  },
+  {
+    "name": "Mission 12 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 12 - Katana"
+  },
+  {
+    "name": "Mission 12 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 12 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 12 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 12 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 12 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 12 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 12 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 12 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 12 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 12 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 12 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 12 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 12 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 12 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 12 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 12 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 12 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 12 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 12 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 12 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 12 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 12 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 12 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 12 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 12 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 12 - Book of Life"
+  },
+  {
+    "name": "Mission 13 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 13 - Katana"
+  },
+  {
+    "name": "Mission 13 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 13 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 13 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 13 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 13 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 13 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 13 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 13 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 13 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 13 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 13 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 13 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 13 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 13 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 13 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 13 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 13 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 13 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 13 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 13 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 13 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 13 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 13 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 13 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 13 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 13 - Book of Life"
+  },
+  {
+    "name": "Mission 14 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 14 - Katana"
+  },
+  {
+    "name": "Mission 14 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 14 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 14 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 14 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 14 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 14 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 14 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 14 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 14 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 14 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 14 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 14 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 14 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 14 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 14 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 14 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 14 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 14 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 14 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 14 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 14 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 14 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 14 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 14 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 14 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 14 - Book of Life"
+  },
+  {
+    "name": "Mission 15 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 15 - Katana"
+  },
+  {
+    "name": "Mission 15 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 15 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 15 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 15 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 15 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 15 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 15 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 15 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 15 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 15 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 15 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 15 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 15 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 15 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 15 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 15 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 15 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 15 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 15 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 15 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 15 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 15 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 15 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 15 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 15 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 15 - Book of Life"
+  },
+  {
+    "name": "Mission 16 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 16 - Katana"
+  },
+  {
+    "name": "Mission 16 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 16 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 16 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 16 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 16 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 16 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 16 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 16 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 16 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 16 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 16 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 16 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 16 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 16 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 16 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 16 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 16 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 16 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 16 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 16 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 16 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 16 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 16 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 16 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 16 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 16 - Book of Life"
+  },
+  {
+    "name": "Mission 17 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 17 - Katana"
+  },
+  {
+    "name": "Mission 17 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 17 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 17 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 17 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 17 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 17 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 17 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 17 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 17 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 17 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 17 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 17 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 17 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 17 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 17 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 17 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 17 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 17 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 17 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 17 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 17 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 17 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 17 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 17 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 17 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 17 - Book of Life"
+  },
+  {
+    "name": "Mission 18 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 18 - Katana"
+  },
+  {
+    "name": "Mission 18 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 18 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 18 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 18 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 18 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 18 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 18 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 18 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 18 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 18 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 18 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 18 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 18 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 18 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 18 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 18 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 18 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 18 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 18 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 18 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 18 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 18 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 18 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 18 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 18 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 18 - Book of Life"
+  },
+  {
+    "name": "Mission 19 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 19 - Katana"
+  },
+  {
+    "name": "Mission 19 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 19 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 19 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 19 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 19 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 19 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 19 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 19 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 19 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 19 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 19 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 19 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 19 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 19 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 19 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 19 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 19 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 19 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 19 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 19 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 19 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 19 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 19 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 19 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 19 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 19 - Book of Life"
+  },
+  {
+    "name": "Mission 20 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 20 - Katana"
+  },
+  {
+    "name": "Mission 20 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 20 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 20 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 20 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 20 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 20 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 20 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 20 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 20 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 20 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 20 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 20 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 20 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 20 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 20 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 20 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 20 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 20 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 20 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 20 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 20 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 20 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 20 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 20 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 20 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 20 - Book of Life"
+  },
+  {
+    "name": "Mission 21 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 21 - Katana"
+  },
+  {
+    "name": "Mission 21 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 21 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 21 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 21 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 21 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 21 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 21 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 21 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 21 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 21 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 21 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 21 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 21 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 21 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 21 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 21 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 21 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 21 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 21 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 21 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 21 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 21 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 21 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 21 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 21 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 21 - Book of Life"
+  },
+  {
+    "name": "Mission 22 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 22 - Katana"
+  },
+  {
+    "name": "Mission 22 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 22 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 22 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 22 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 22 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 22 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 22 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 22 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 22 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 22 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 22 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 22 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 22 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 22 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 22 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 22 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 22 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 22 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 22 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 22 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 22 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 22 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 22 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 22 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 22 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 22 - Book of Life"
+  },
+  {
+    "name": "Mission 23 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 23 - Katana"
+  },
+  {
+    "name": "Mission 23 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 23 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 23 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 23 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 23 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 23 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 23 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 23 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 23 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 23 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 23 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 23 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 23 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 23 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 23 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 23 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 23 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 23 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 23 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 23 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 23 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 23 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 23 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 23 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 23 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 23 - Book of Life"
+  },
+  {
+    "name": "Mission 24 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 24 - Katana"
+  },
+  {
+    "name": "Mission 24 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 24 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 24 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 24 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 24 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 24 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 24 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 24 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 24 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 24 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 24 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 24 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 24 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 24 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 24 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 24 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 24 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 24 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 24 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 24 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 24 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 24 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 24 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 24 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 24 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 24 - Book of Life"
+  },
+  {
+    "name": "Mission 25 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 25 - Katana"
+  },
+  {
+    "name": "Mission 25 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 25 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 25 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 25 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 25 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 25 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 25 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 25 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 25 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 25 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 25 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 25 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 25 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 25 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 25 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 25 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 25 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 25 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 25 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 25 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 25 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 25 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 25 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 25 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 25 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 25 - Book of Life"
+  },
+  {
+    "name": "Mission 26 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 26 - Katana"
+  },
+  {
+    "name": "Mission 26 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 26 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 26 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 26 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 26 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 26 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 26 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 26 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 26 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 26 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 26 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 26 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 26 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 26 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 26 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 26 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 26 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 26 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 26 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 26 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 26 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 26 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 26 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 26 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 26 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 26 - Book of Life"
+  },
+  {
+    "name": "Mission 27 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 27 - Katana"
+  },
+  {
+    "name": "Mission 27 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 27 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 27 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 27 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 27 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 27 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 27 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 27 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 27 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 27 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 27 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 27 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 27 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 27 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 27 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 27 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 27 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 27 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 27 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 27 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 27 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 27 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 27 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 27 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 27 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 27 - Book of Life"
+  },
+  {
+    "name": "Mission 28 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 28 - Katana"
+  },
+  {
+    "name": "Mission 28 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 28 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 28 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 28 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 28 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 28 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 28 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 28 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 28 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 28 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 28 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 28 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 28 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 28 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 28 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 28 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 28 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 28 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 28 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 28 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 28 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 28 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 28 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 28 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 28 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 28 - Book of Life"
+  },
+  {
+    "name": "Mission 29 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 29 - Katana"
+  },
+  {
+    "name": "Mission 29 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 29 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 29 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 29 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 29 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 29 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 29 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 29 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 29 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 29 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 29 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 29 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 29 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 29 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 29 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 29 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 29 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 29 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 29 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 29 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 29 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 29 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 29 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 29 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 29 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 29 - Book of Life"
+  },
+  {
+    "name": "Mission 30 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 30 - Katana"
+  },
+  {
+    "name": "Mission 30 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 30 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 30 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 30 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 30 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 30 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 30 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 30 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 30 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 30 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 30 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 30 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 30 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 30 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 30 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 30 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 30 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 30 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 30 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 30 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 30 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 30 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 30 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 30 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 30 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 30 - Book of Life"
+  },
+  {
+    "name": "Mission 31 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 31 - Katana"
+  },
+  {
+    "name": "Mission 31 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 31 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 31 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 31 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 31 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 31 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 31 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 31 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 31 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 31 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 31 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 31 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 31 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 31 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 31 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 31 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 31 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 31 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 31 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 31 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 31 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 31 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 31 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 31 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 31 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 31 - Book of Life"
+  },
+  {
+    "name": "Mission 32 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 32 - Katana"
+  },
+  {
+    "name": "Mission 32 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 32 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 32 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 32 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 32 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 32 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 32 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 32 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 32 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 32 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 32 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 32 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 32 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 32 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 32 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 32 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 32 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 32 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 32 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 32 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 32 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 32 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 32 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 32 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 32 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 32 - Book of Life"
+  },
+  {
+    "name": "Mission 33 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 33 - Katana"
+  },
+  {
+    "name": "Mission 33 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 33 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 33 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 33 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 33 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 33 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 33 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 33 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 33 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 33 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 33 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 33 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 33 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 33 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 33 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 33 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 33 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 33 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 33 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 33 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 33 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 33 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 33 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 33 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 33 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 33 - Book of Life"
+  },
+  {
+    "name": "Mission 34 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 34 - Katana"
+  },
+  {
+    "name": "Mission 34 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 34 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 34 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 34 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 34 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 34 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 34 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 34 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 34 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 34 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 34 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 34 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 34 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 34 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 34 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 34 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 34 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 34 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 34 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 34 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 34 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 34 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 34 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 34 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 34 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 34 - Book of Life"
+  },
+  {
+    "name": "Mission 35 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 35 - Katana"
+  },
+  {
+    "name": "Mission 35 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 35 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 35 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 35 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 35 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 35 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 35 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 35 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 35 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 35 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 35 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 35 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 35 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 35 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 35 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 35 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 35 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 35 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 35 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 35 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 35 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 35 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 35 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 35 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 35 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 35 - Book of Life"
+  },
+  {
+    "name": "Mission 36 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 36 - Katana"
+  },
+  {
+    "name": "Mission 36 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 36 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 36 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 36 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 36 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 36 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 36 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 36 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 36 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 36 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 36 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 36 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 36 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 36 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 36 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 36 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 36 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 36 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 36 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 36 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 36 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 36 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 36 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 36 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 36 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 36 - Book of Life"
+  },
+  {
+    "name": "Mission 37 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 37 - Katana"
+  },
+  {
+    "name": "Mission 37 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 37 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 37 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 37 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 37 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 37 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 37 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 37 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 37 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 37 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 37 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 37 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 37 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 37 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 37 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 37 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 37 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 37 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 37 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 37 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 37 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 37 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 37 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 37 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 37 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 37 - Book of Life"
+  },
+  {
+    "name": "Mission 38 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 38 - Katana"
+  },
+  {
+    "name": "Mission 38 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 38 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 38 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 38 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 38 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 38 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 38 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 38 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 38 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 38 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 38 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 38 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 38 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 38 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 38 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 38 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 38 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 38 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 38 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 38 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 38 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 38 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 38 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 38 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 38 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 38 - Book of Life"
+  },
+  {
+    "name": "Mission 39 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 39 - Katana"
+  },
+  {
+    "name": "Mission 39 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 39 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 39 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 39 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 39 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 39 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 39 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 39 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 39 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 39 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 39 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 39 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 39 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 39 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 39 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 39 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 39 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 39 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 39 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 39 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 39 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 39 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 39 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 39 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 39 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 39 - Book of Life"
+  },
+  {
+    "name": "Mission 40 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 40 - Katana"
+  },
+  {
+    "name": "Mission 40 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 40 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 40 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 40 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 40 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 40 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 40 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 40 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 40 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 40 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 40 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 40 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 40 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 40 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 40 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 40 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 40 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 40 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 40 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 40 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 40 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 40 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 40 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 40 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 40 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 40 - Book of Life"
+  },
+  {
+    "name": "Mission 41 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 41 - Katana"
+  },
+  {
+    "name": "Mission 41 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 41 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 41 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 41 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 41 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 41 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 41 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 41 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 41 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 41 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 41 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 41 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 41 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 41 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 41 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 41 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 41 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 41 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 41 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 41 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 41 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 41 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 41 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 41 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 41 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 41 - Book of Life"
+  },
+  {
+    "name": "Mission 42 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 42 - Katana"
+  },
+  {
+    "name": "Mission 42 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 42 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 42 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 42 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 42 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 42 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 42 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 42 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 42 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 42 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 42 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 42 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 42 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 42 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 42 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 42 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 42 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 42 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 42 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 42 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 42 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 42 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 42 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 42 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 42 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 42 - Book of Life"
+  },
+  {
+    "name": "Mission 43 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 43 - Katana"
+  },
+  {
+    "name": "Mission 43 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 43 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 43 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 43 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 43 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 43 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 43 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 43 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 43 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 43 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 43 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 43 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 43 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 43 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 43 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 43 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 43 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 43 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 43 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 43 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 43 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 43 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 43 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 43 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 43 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 43 - Book of Life"
+  },
+  {
+    "name": "Mission 44 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 44 - Katana"
+  },
+  {
+    "name": "Mission 44 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 44 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 44 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 44 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 44 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 44 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 44 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 44 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 44 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 44 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 44 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 44 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 44 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 44 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 44 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 44 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 44 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 44 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 44 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 44 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 44 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 44 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 44 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 44 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 44 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 44 - Book of Life"
+  },
+  {
+    "name": "Mission 45 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 45 - Katana"
+  },
+  {
+    "name": "Mission 45 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 45 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 45 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 45 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 45 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 45 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 45 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 45 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 45 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 45 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 45 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 45 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 45 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 45 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 45 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 45 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 45 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 45 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 45 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 45 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 45 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 45 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 45 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 45 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 45 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 45 - Book of Life"
+  },
+  {
+    "name": "Mission 46 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 46 - Katana"
+  },
+  {
+    "name": "Mission 46 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 46 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 46 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 46 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 46 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 46 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 46 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 46 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 46 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 46 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 46 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 46 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 46 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 46 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 46 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 46 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 46 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 46 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 46 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 46 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 46 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 46 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 46 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 46 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 46 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 46 - Book of Life"
+  },
+  {
+    "name": "Mission 47 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 47 - Katana"
+  },
+  {
+    "name": "Mission 47 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 47 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 47 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 47 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 47 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 47 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 47 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 47 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 47 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 47 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 47 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 47 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 47 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 47 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 47 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 47 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 47 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 47 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 47 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 47 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 47 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 47 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 47 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 47 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 47 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 47 - Book of Life"
+  },
+  {
+    "name": "Mission 48 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 48 - Katana"
+  },
+  {
+    "name": "Mission 48 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 48 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 48 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 48 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 48 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 48 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 48 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 48 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 48 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 48 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 48 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 48 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 48 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 48 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 48 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 48 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 48 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 48 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 48 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 48 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 48 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 48 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 48 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 48 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 48 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 48 - Book of Life"
+  },
+  {
+    "name": "Mission 49 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 49 - Katana"
+  },
+  {
+    "name": "Mission 49 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 49 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 49 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 49 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 49 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 49 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 49 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 49 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 49 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 49 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 49 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 49 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 49 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 49 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 49 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 49 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 49 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 49 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 49 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 49 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 49 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 49 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 49 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 49 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 49 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 49 - Book of Life"
+  },
+  {
+    "name": "Mission 50 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 50 - Katana"
+  },
+  {
+    "name": "Mission 50 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 50 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 50 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 50 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 50 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 50 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 50 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 50 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 50 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 50 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 50 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 50 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 50 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 50 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 50 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 50 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 50 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 50 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 50 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 50 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 50 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 50 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 50 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 50 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 50 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 50 - Book of Life"
+  },
+  {
+    "name": "Mission 51 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 51 - Katana"
+  },
+  {
+    "name": "Mission 51 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 51 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 51 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 51 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 51 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 51 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 51 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 51 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 51 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 51 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 51 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 51 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 51 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 51 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 51 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 51 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 51 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 51 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 51 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 51 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 51 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 51 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 51 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 51 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 51 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 51 - Book of Life"
+  },
+  {
+    "name": "Mission 52 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 52 - Katana"
+  },
+  {
+    "name": "Mission 52 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 52 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 52 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 52 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 52 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 52 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 52 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 52 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 52 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 52 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 52 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 52 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 52 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 52 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 52 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 52 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 52 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 52 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 52 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 52 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 52 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 52 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 52 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 52 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 52 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 52 - Book of Life"
+  },
+  {
+    "name": "Mission 53 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 53 - Katana"
+  },
+  {
+    "name": "Mission 53 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 53 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 53 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 53 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 53 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 53 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 53 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 53 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 53 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 53 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 53 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 53 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 53 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 53 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 53 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 53 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 53 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 53 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 53 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 53 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 53 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 53 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 53 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 53 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 53 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 53 - Book of Life"
+  },
+  {
+    "name": "Mission 54 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 54 - Katana"
+  },
+  {
+    "name": "Mission 54 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 54 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 54 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 54 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 54 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 54 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 54 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 54 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 54 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 54 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 54 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 54 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 54 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 54 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 54 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 54 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 54 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 54 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 54 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 54 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 54 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 54 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 54 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 54 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 54 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 54 - Book of Life"
+  },
+  {
+    "name": "Mission 55 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 55 - Katana"
+  },
+  {
+    "name": "Mission 55 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 55 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 55 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 55 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 55 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 55 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 55 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 55 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 55 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 55 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 55 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 55 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 55 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 55 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 55 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 55 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 55 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 55 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 55 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 55 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 55 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 55 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 55 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 55 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 55 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 55 - Book of Life"
+  },
+  {
+    "name": "Mission 56 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 56 - Katana"
+  },
+  {
+    "name": "Mission 56 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 56 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 56 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 56 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 56 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 56 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 56 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 56 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 56 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 56 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 56 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 56 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 56 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 56 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 56 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 56 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 56 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 56 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 56 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 56 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 56 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 56 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 56 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 56 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 56 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 56 - Book of Life"
+  },
+  {
+    "name": "Mission 57 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 57 - Katana"
+  },
+  {
+    "name": "Mission 57 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 57 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 57 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 57 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 57 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 57 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 57 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 57 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 57 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 57 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 57 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 57 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 57 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 57 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 57 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 57 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 57 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 57 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 57 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 57 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 57 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 57 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 57 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 57 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 57 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 57 - Book of Life"
+  },
+  {
+    "name": "Mission 58 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 58 - Katana"
+  },
+  {
+    "name": "Mission 58 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 58 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 58 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 58 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 58 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 58 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 58 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 58 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 58 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 58 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 58 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 58 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 58 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 58 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 58 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 58 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 58 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 58 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 58 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 58 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 58 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 58 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 58 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 58 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 58 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 58 - Book of Life"
+  },
+  {
+    "name": "Mission 59 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 59 - Katana"
+  },
+  {
+    "name": "Mission 59 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 59 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 59 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 59 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 59 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 59 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 59 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 59 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 59 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 59 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 59 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 59 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 59 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 59 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 59 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 59 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 59 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 59 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 59 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 59 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 59 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 59 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 59 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 59 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 59 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 59 - Book of Life"
+  },
+  {
+    "name": "Mission 60 - Katana",
+    "type": "toggle",
+    "img": "images/Katana.png",
+    "codes": "Mission 60 - Katana"
+  },
+  {
+    "name": "Mission 60 - Purify (Fire)",
+    "type": "toggle",
+    "img": "images/PurifyFire.png",
+    "codes": "Mission 60 - Purify (Fire)"
+  },
+  {
+    "name": "Mission 60 - Purify (Discard)",
+    "type": "toggle",
+    "img": "images/PurifyDiscard.png",
+    "codes": "Mission 60 - Purify (Discard)"
+  },
+  {
+    "name": "Mission 60 - Elevate (Fire)",
+    "type": "toggle",
+    "img": "images/ElevateFire.png",
+    "codes": "Mission 60 - Elevate (Fire)"
+  },
+  {
+    "name": "Mission 60 - Elevate (Discard)",
+    "type": "toggle",
+    "img": "images/ElevateDiscard.png",
+    "codes": "Mission 60 - Elevate (Discard)"
+  },
+  {
+    "name": "Mission 60 - Godspeed (Fire)",
+    "type": "toggle",
+    "img": "images/GodspeedFire.png",
+    "codes": "Mission 60 - Godspeed (Fire)"
+  },
+  {
+    "name": "Mission 60 - Godspeed (Discard)",
+    "type": "toggle",
+    "img": "images/GodspeedDiscard.png",
+    "codes": "Mission 60 - Godspeed (Discard)"
+  },
+  {
+    "name": "Mission 60 - Stomp (Fire)",
+    "type": "toggle",
+    "img": "images/StompFire.png",
+    "codes": "Mission 60 - Stomp (Fire)"
+  },
+  {
+    "name": "Mission 60 - Stomp (Discard)",
+    "type": "toggle",
+    "img": "images/StompDiscard.png",
+    "codes": "Mission 60 - Stomp (Discard)"
+  },
+  {
+    "name": "Mission 60 - Fireball (Fire)",
+    "type": "toggle",
+    "img": "images/FireballFire.png",
+    "codes": "Mission 60 - Fireball (Fire)"
+  },
+  {
+    "name": "Mission 60 - Fireball (Discard)",
+    "type": "toggle",
+    "img": "images/FireballDiscard.png",
+    "codes": "Mission 60 - Fireball (Discard)"
+  },
+  {
+    "name": "Mission 60 - Dominion (Fire)",
+    "type": "toggle",
+    "img": "images/DominionFire.png",
+    "codes": "Mission 60 - Dominion (Fire)"
+  },
+  {
+    "name": "Mission 60 - Dominion (Discard)",
+    "type": "toggle",
+    "img": "images/DominionDiscard.png",
+    "codes": "Mission 60 - Dominion (Discard)"
+  },
+  {
+    "name": "Mission 60 - Book of Life",
+    "type": "toggle",
+    "img": "images/Boof.png",
+    "codes": "Mission 60 - Book of Life"
+  }
+]
